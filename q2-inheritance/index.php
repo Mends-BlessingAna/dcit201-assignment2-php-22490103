@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-// Name: YOUR FULL NAME
+// Name: Mends Blessing Ana
 // Student ID: 22490103
 // Question 2: Inheritance - Test Program
 
